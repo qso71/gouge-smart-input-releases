@@ -1,6 +1,6 @@
 cask "gouge-smart-input" do
-  version "1.7.0"
-  sha256 "6b774f4b664474123dd9951af022a78d9a6de9e10111e783d88b0f815f778470"
+  version "1.7.1"
+  sha256 "034da4e5c5e899aded53c7ef3e47a7c6a4c4d37e24416541921bfb49f8fbd797"
 
   url "https://github.com/qso71/gouge-smart-input-releases/releases/download/v#{version}/GougeSmartInput-#{version}.pkg"
   name "狗哥智慧輸入法"
